@@ -524,3 +524,7 @@ SafeBenchmark.testServercheck  avgt   25  0.012 ±  0.001  ms/op
 # 内存调用消耗计算
 
 需要配合测试计算一下QPS为峰值时对服务端的内存压力
+
+## 许可
+
+本仓库代码以 MIT 许可发布，见 [LICENSE](LICENSE)。
